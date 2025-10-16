@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertex Cloud API</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-theme">
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Vertex Cloud</div>
+            <nav>
+                <a href="#endpoints">Endpoints</a>
+                <a href="#about">About</a>
+                <a href="#" class="cta-button">Get Started</a>
+                <button id="theme-toggle" aria-label="Toggle dark and light theme">
+                    <svg id="sun-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h1>The Future of File Management. **Simply Integrated.**</h1>
+                <p><strong>Vertex Cloud</strong> is a robust, secure, and developer-friendly API for effortless user authentication and file lifecycle management.</p>
+                <a href="#endpoints" class="cta-button primary-cta">Explore Endpoints</a>
+                <a href="https://github.com/DukeeTheProgrammer/vertexcloud.git" target="_blank" class="cta-button secondary-cta">View on GitHub</a>
+            </div>
+        </section>
+
+        <section id="endpoints" class="endpoints-section">
+            <div class="container">
+                <h2>API Endpoints Documentation</h2>
+		<h5><a href="https://vertexcloud-api.onrender.com/">https://vertexcloud-api.onrender.com</a></h5>
+                <div class="endpoint-list">
+                    <div class="endpoint-group">
+                        <h3>User & Authentication</h3>
+                        <div class="endpoint-item">
+                            <span class="method post">POST</span>
+                            <span class="path">/signup/</span>
+                            <p class="description">Register a new user account.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method post">POST</span>
+                            <span class="path">/login/</span>
+                            <p class="description">Authenticate and receive a user session token.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method get">GET</span>
+                            <span class="path">/token/</span>
+                            <p class="description">Retrieve your active token for easy file access.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method delete">DELETE</span>
+                            <span class="path">/delete/user/</span>
+                            <p class="description">Permanently delete the authenticated user's account and all associated files.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method post">POST</span>
+                            <span class="path">/clear/session</span>
+                            <p class="description">Removes all necessary files stored in the session.</p>
+                        </div>
+                    </div>
+
+                    <div class="endpoint-group">
+                        <h3>File Operations</h3>
+                        <div class="endpoint-item">
+                            <span class="method post">POST</span>
+                            <span class="path">/create/file</span>
+                            <p class="description">Upload and create a new file associated with the authenticated user.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method get">GET</span>
+                            <span class="path">/get/files/</span>
+                            <p class="description">Fetch a list of all files and their metadata associated with the user.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method get">GET</span>
+                            <span class="path">/get/file/</span>
+                            <p class="description">Retrieve a single file using its ID, requires user token.</p>
+                        </div>
+                        <div class="endpoint-item">
+                            <span class="method delete">DELETE</span>
+                            <span class="path">/delete/file/</span>
+                            <p class="description">Delete a specific file using its ID and user token for access control.</p>
+                        </div>
+                    </div>
+
+                     <div class="endpoint-group">
+                        <h3>System Health</h3>
+                        <div class="endpoint-item">
+                            <span class="method get">GET</span>
+                            <span class="path">/</span>
+                            <p class="description">Check the current operational health status of the API.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <section id="about" class="about-section">
+            <div class="container">
+                <h2>Why Vertex Cloud?</h2>
+                <p>We built Vertex Cloud to be the fastest, most reliable backbone for your application's storage needs. With clear, RESTful endpoints and robust authentication, you can focus on building your core features, knowing your user data and files are in safe hands.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="social-links">
+                <a href="https://github.com/DukeeTheProgrammer" target="_blank" aria-label="GitHub Profile">GitHub Handle</a>
+                <span>|</span>
+                <a href="https://x.com/Dukeecodes" target="_blank" aria-label="X (formerly Twitter) Profile">X Handle</a>
+            </div>
+            <p class="footer-signoff">&copy; 2025 DukeeTheProgrammer All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
